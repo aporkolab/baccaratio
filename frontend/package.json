@@ -34,7 +34,7 @@
     "zone.js": "~0.16.3"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "22.2.5",
+    "@angular-devkit/build-angular": "22.3.0",
     "@angular/cli": "22.2.5",
     "@angular/compiler-cli": "22.2.4",
     "@types/jasmine": "~6.0.0",
@@ -58,6 +58,9 @@
     "braces": "$braces",
     "compression": "^1.8.2",
     "minimatch": "$minimatch",
-    "picomatch": "$picomatch"
+    "picomatch": "$picomatch",
+    "http-proxy-middleware@4": "^4.2.2",
+    "semver@7": "^7.8.6",
+    "terser@5": "^5.51.3"
   }
 }
